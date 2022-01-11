@@ -1,1 +1,9 @@
-## Projects management tools
+## **Projects management tools**
+## **[Todoist](https://todoist.com/)**
+
+* ข้อดี
+1. ใช่งานง่าย
+2. ฟรี 
+3. มีลูกเล่นเยอะ
+* ข้อเสีย
+1. ยังไม่เหมาะกับการใช้งานกับโปรเจคที่มีขนาดใหญ่
