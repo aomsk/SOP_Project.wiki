@@ -2,7 +2,7 @@
 ![Jira](https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/6163e3b77d20e67bb54adaf9_8w7toIzgNNHbP8RR2a0izEqaMU4cegHJi3-4dvqjQ2s3tXzytE3yveLB9AeD_oEdyeVGz-iiaXodzloNyTATU9EG5tjmZUljrjGjNiMe9-xZ41_WbRHLmFYBI6sohTpksbc-_MnC%3Ds0.png)
 
 ### การแบ่งงานแบบ Epic และ Story
-Jira จึงได้มีการแบ่งงานออกเป็น Epic และ Story เพิ่มเข้ามา โดยในหนึ่ง Project จะประกอบด้วยหลาย ๆ Epic แต่ละ Epic คือผลลัพท์และเป็นเหมือนธีมของ Story ซึ่งในหนึ่ง Epic จะประกอบด้วยหลาย ๆ Story แต่ละ Story จะนำไปสู่การสร้าง Task และ Subtask เพื่อดำเนินงานต่อไปเป็นส่วน ๆ ตามความเหมาะสม รวมถึง Plan, Track, Release และทำ Report ได้​
+Jira มีการแบ่งงานออกเป็น Epic และ Story โดยในหนึ่ง Project จะประกอบด้วยหลาย ๆ Epic แต่ละ Epic คือผลลัพท์และเป็นเหมือนธีมของ Story ซึ่งในหนึ่ง Epic จะประกอบด้วยหลาย ๆ Story แต่ละ Story จะนำไปสู่การสร้าง Task และ Subtask เพื่อดำเนินงานต่อไปเป็นส่วน ๆ ตามความเหมาะสม รวมถึง Plan, Track, Release และทำ Report ได้​
 <p align="center">
   <img src="https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/6163e3b6febd8789ff3b8d5d_HjEBYqnt3rvG9isGA-dxILcgeydbsrovurfSpWAnkP_hUSirzEU8xj2gUJAaRevjl_xPWhMoOSld7hvuXQjtG-7UDUggM-kIqZCu_7GRqdNXQQarI0SqJSZSsBK8588jeBSUjgNV%3Ds0.png" width=50% height=50%>
 </p>
@@ -12,6 +12,12 @@ Jira จึงได้มีการแบ่งงานออกเป็น
 <p align="center">
   <img src="https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/6163e3b7ebaf7d69238448f9_jlufpEZ_j0GaXm5ng59_q2GSEAmIPMhDbflSfPqqDLHcpc20D-AOjV_2WTau8BmppmwZlTHKExYBzfU44vkDjxpUP_PU3JsLLJIZgmfWgGCxeI2k-XMsqm-vawmfQj5sAiW9Rhop%3Ds0.png" width=50% height=50%>
 </p>
+
+### หน้า Dashboard กับ Report ที่หลากหลาย
+สามารถแสดง Report ได้หลากหลาย Dashboard มีถึง 33 Gadgets ให้นำมาใส่ได้ ไม่ว่าจะเป็น Burndown chart, Sprint report, Velocity chart หรือ Flow diagram เป็นต้น ซึ่งในส่วนนี้จะช่วยให้บุคลากรระดับสูงสามารถติดตาม Performance ของทีมได้แบบเรียลไทม์ 
+
+### รูปแบบที่เหมาะกับ Issue Management 
+อีกจุดหนึ่งที่โดนเด่นของ Jira ก็คือในด้าน Bug Tracking และ Issue Management ที่ Atlassian ตั้งใจพัฒนา Jira มาเพื่อให้คอยช่วยเหล่าผู้พัฒนาซอฟต์แวร์ในเรื่อง Bug tracking ของโปรเจกต์ ซึ่ง Bug และปัญหาที่พบทั้งหมดจะสามารถดูได้ใน Backlog ซึ่งจะช่วยให้ทีมสามารถเรียงลำดับว่าจะจัดการ Bug ใดก่อน
 
 ### **ข้อดี**
   * เหมาะกับองค์กรขนาดใหญ่และถูกพัฒนามาเพื่อเสริมสร้างการทำงานแบบ Agile โดยเฉพาะ ด้วย Scrum board, Kanban board, Scrum analytics, Backlog
