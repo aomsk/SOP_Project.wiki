@@ -1,3 +1,4 @@
+## **[Jira](https://www.atlassian.com/software/jira)**
 Jira เปิดตัวให้ใช้งานครั้งแรกมาตั้งแต่ปี 2002 เป็นซอฟต์แวร์หมวดหมู่ Productivity จาก Atlassian (บริษัทเจ้าของเดียวกับ Trello) ซึ่งถูกนำมาใช้งานอย่างแพร่หลาย ไม่ว่าจะเป็น Twitter, Visa, Pfizer และ Cisco ปัจจุบัน Jira มีลูกค้ามากมายทั่วโลกกว่า 122 ประเทศ มีเวอร์ชั่นฟรีให้ใช้เช่นกัน
 ![Jira](https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/6163e3b77d20e67bb54adaf9_8w7toIzgNNHbP8RR2a0izEqaMU4cegHJi3-4dvqjQ2s3tXzytE3yveLB9AeD_oEdyeVGz-iiaXodzloNyTATU9EG5tjmZUljrjGjNiMe9-xZ41_WbRHLmFYBI6sohTpksbc-_MnC%3Ds0.png)
 
