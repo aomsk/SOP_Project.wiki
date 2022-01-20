@@ -1,14 +1,8 @@
-## User Flow
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
-| col 4 is |    centered   |   $12 |
+## **User Flow**
 
-## UI Flow
+## **UI Flow**
 
-## Acceptance tests
+## **Acceptance tests**
 |  Case No.  |     Case Name    | Case Description |   Input   |  Test To Pass |      Test To Failures       |   Expected Result   |    Test Result    |
 |:----------:|:----------------:|:----------------:|:---------:|:-------------:|:---------------------------:|:-------------------:|:-----------------:|
 |      1     |                  |                  |           |               |                             |                     |                   |
@@ -16,8 +10,8 @@
 |      3     |                  |                  |           |               |                             |                     |                   |
 |      4     |                  |                  |           |               |                             |                     |                   |
 |      5     |                  |                  |           |               |                             |                     |                   |
-## Technical
+## **Technical**
 ### Frontend
 ### Backend
 
-## Database
+## **Database**
