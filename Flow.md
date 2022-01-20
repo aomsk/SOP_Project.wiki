@@ -13,7 +13,11 @@
 ## **Technical**
 ### Frontend
 ### Backend
-|    API Name   | Endpoint | Request | Response |
-|:-------------:|:--------:|:-------:|:--------:|
-|Get All Product|          |         |          |
+|    API Name   | Method |   Endpoint  | Request | Response |
+|:-------------:|:------:|:-----------:|:-------:|:--------:|
+|Get All Posts  |   GET  |      /      |         |          |
+|Create Post    |   POST |      /      |         |          |
+|Get Post       |   GET  |  /post/{id} |         |          |
+
+
 ## **Database**
