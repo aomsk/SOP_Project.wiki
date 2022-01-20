@@ -9,7 +9,6 @@
 ## UI Flow
 
 ## Acceptance tests
-### Business Logic Flow
 |  Case No.  |     Case Name    | Case Description |   Input   |  Test To Pass |      Test To Failures       |   Expected Result   |    Test Result    |
 |:----------:|:----------------:|:----------------:|:---------:|:-------------:|:---------------------------:|:-------------------:|:-----------------:|
 |      1     |                  |                  |           |               |                             |                     |                   |
@@ -22,4 +21,3 @@
 ### Backend
 
 ## Database
-ใช้ MongoDB
