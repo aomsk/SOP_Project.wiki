@@ -13,5 +13,7 @@
 ## **Technical**
 ### Frontend
 ### Backend
-
+|    API Name   | Endpoint | Request | Response |
+|:-------------:|:--------:|:-------:|:--------:|
+|Get All Product|          |         |          |
 ## **Database**
