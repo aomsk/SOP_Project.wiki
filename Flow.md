@@ -13,6 +13,7 @@
 ## **Technical**
 ### Frontend
 ### Backend
+APT
 |    API Name   | Method |   Endpoint  | Request | Response |
 |:-------------:|:------:|:-----------:|:-------:|:--------:|
 |Get All Posts  |   GET  |      /      |         |          |
