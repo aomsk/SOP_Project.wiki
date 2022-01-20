@@ -18,6 +18,3 @@
 |Get All Posts  |   GET  |      /      |         |          |
 |Create Post    |   POST |      /      |         |          |
 |Get Post       |   GET  |  /post/{id} |         |          |
-
-
-## **Database**
