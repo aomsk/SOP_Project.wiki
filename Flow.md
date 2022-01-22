@@ -3,13 +3,13 @@
 ## **UI Flow**
 
 ## **Acceptance Tests**
-|  Case No.  |     Case Name    | Case Description |   Input   |  Test To Pass |      Test To Failures       |   Expected Result   |    Test Result    |
-|:----------:|:----------------:|:----------------:|:---------:|:-------------:|:---------------------------:|:-------------------:|:-----------------:|
-|      1     |                  |                  |           |               |                             |                     |                   |
-|      2     |                  |                  |           |               |                             |                     |                   |
-|      3     |                  |                  |           |               |                             |                     |                   |
-|      4     |                  |                  |           |               |                             |                     |                   |
-|      5     |                  |                  |           |               |                             |                     |                   |
+|  Case No.  |     Case Name    | Case Description |   Input   |    Expected Result   |    Test Result    |
+|:----------:|:----------------:|:----------------:|:---------:|:--------------------:|:-----------------:|
+|      1     |                  |                  |           |                      |                   |
+|      2     |                  |                  |           |                      |                   |
+|      3     |                  |                  |           |                      |                   |
+|      4     |                  |                  |           |                      |                   |
+|      5     |                  |                  |           |                      |                   |
 ## **Technical**
 ### Frontend
 ### Backend
