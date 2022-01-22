@@ -3,18 +3,8 @@
 ## **UI Flow**
 
 ## **Acceptance Tests**
-|  Case No.  |     Case Name    | Case Description |   Input   |    Expected Result   |    Test Result    |
-|:----------:|:----------------:|:----------------:|:---------:|:--------------------:|:-----------------:|
-|      1     |                  |                  |           |                      |                   |
-|      2     |                  |                  |           |                      |                   |
-|      3     |                  |                  |           |                      |                   |
-|      4     |                  |                  |           |                      |                   |
-|      5     |                  |                  |           |                      |                   |
-|      6     |                  |                  |           |                      |                   |
-|      7     |                  |                  |           |                      |                   |
-|      8     |                  |                  |           |                      |                   |
-|      9     |                  |                  |           |                      |                   |
-|      10     |                  |                  |           |                      |                   |
+![Acceptance tests](https://sv1.picz.in.th/images/2022/01/22/nAIx0e.png)
+Google Sheets : [Acceptance tests](https://docs.google.com/spreadsheets/d/18ljhKHo7jnDMbrk7Idj1_IaUVhtqaUVJ9BPbEU_slpo/edit?usp=sharing)
 ## **Technical**
 ### Frontend
 ### Backend
